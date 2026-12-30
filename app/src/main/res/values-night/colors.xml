@@ -1,0 +1,13 @@
+<resources>
+    <color name="icon_background">#203553</color>
+    <color name="state_allowed">#70E1AC</color>
+    <color name="state_denied">#FFB35F</color>
+    <color name="state_check">#C0C3CC</color>
+    <color name="page">#10171B</color>
+    <color name="panel">#1B252B</color>
+    <color name="ink">#E3EFEF</color>
+    <color name="secondary_text">#B1BFC5</color>
+    <color name="accent">#80DDD0</color>
+    <color name="tint">#23443F</color>
+    <color name="divider">#334148</color>
+</resources>
